@@ -1,6 +1,6 @@
-package com.alfakynz.defaultgamemode.mixin;
+package net.takerudavis.defaultgamemode.mixin;
 
-import com.alfakynz.defaultgamemode.config.Config;
+import net.takerudavis.defaultgamemode.config.Config;
 import net.minecraft.client.gui.screens.worldselection.CreateWorldScreen;
 import net.minecraft.client.gui.screens.worldselection.WorldCreationUiState;
 import net.minecraft.world.Difficulty;

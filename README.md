@@ -2,8 +2,9 @@
 
 This mod lets you change the default world gamemode (survival, hardcore, creative, spectator) when creating a new world. It won’t change the gamemode of an existing world!
 
-[![fabric](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/fabric_64h.png)](https://fabricmc.net/)
-[![quilt](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/quilt_64h.png)](https://quiltmc.org/)
+> Maintained by TakeruDavis. Unofficial port of the original [Default Gamemode](https://github.com/Alfakynz/Default-Gamemode) by Alfakynz.
+
+[![neoforge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/neoforge_64h.png)](https://neoforged.net/)
 
 [![github](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_64h.png)](https://github.com/Alfakynz/Default-Gamemode)
 [![modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png)](https://modrinth.com/project/idPolUDF)
@@ -15,14 +16,12 @@ This mod lets you change the default world gamemode (survival, hardcore, creativ
 - Changes the default gamemode when creating a new world
 - Changes the default difficulty when creating a new world
 - Supports all gamemodes: Survival, Hardcore, Creative, and Spectator
-- Includes settings to configure which gamemode to set as default (with [ModMenu](https://modrinth.com/mod/mOgUt4GM) and [Cloth Config API](https://modrinth.com/mod/9s6osm5g))
-- Compatibility with [Modern World Creation](https://github.com/Keksuccino/ModernWorldCreation)
+- Includes settings to configure which gamemode and difficulty to set as default (with [Cloth Config API](https://modrinth.com/mod/9s6osm5g))
 
 ## 🔄 Versions
 
-- Minecraft  >= 1.20
-- Fabric >= 0.16.4
-- Quilt  >= 0.17.3
+- Minecraft 1.21.1
+- NeoForge >= 21.1.227
 
 # ⬇️ Installation
 

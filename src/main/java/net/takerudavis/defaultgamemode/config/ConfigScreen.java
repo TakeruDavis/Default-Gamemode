@@ -1,4 +1,4 @@
-package com.alfakynz.defaultgamemode.config;
+package net.takerudavis.defaultgamemode.config;
 
 import me.shedaniel.clothconfig2.api.ConfigBuilder;
 import me.shedaniel.clothconfig2.api.ConfigEntryBuilder;

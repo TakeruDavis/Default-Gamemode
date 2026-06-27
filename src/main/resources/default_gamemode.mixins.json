@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "net.takerudavis.defaultgamemode.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GameModeMixin",
+    "GameDifficultyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

@@ -1,4 +1,4 @@
-package com.alfakynz.defaultgamemode.config;
+package net.takerudavis.defaultgamemode.config;
 
 import net.minecraft.client.gui.screens.worldselection.WorldCreationUiState.SelectedGameMode;
 import net.minecraft.world.Difficulty;
@@ -10,7 +10,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 
-import static com.alfakynz.defaultgamemode.DefaultGamemode.LOGGER;
+import static net.takerudavis.defaultgamemode.DefaultGamemode.LOGGER;
 
 public class Config {
 
